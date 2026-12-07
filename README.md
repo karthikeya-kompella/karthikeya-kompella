@@ -26,12 +26,30 @@
 
 ## 🔧 Current Garage
 
-```text
- P   MACHINE       WHAT IT DOES              STATUS
- 1   KNETRA        AI workspace + voice AI   🟢 LIVE
- 2   F1 PitWall    Power BI team dashboard   🔴 on track
- 3   Jarvis 2.0    voice assistant + pets    🔴 on track
-```
+| Project | What it does |
+|---|---|
+| [**KNETRA**](https://knetra.live) | AI products for businesses: team workspace and voice AI |
+| [**KRAG**](https://github.com/karthikeya-kompella/KRAG---BACKEND) | Multi-tenant RAG platform for querying company documents ([frontend](https://github.com/karthikeya-kompella/KRAG---OCEAN-OF-KNOWLEDGE-)) |
+| [**NeuroRAG**](https://github.com/karthikeya-kompella/NEURO-RAG---RESEARCH-) | Explainable stress detection from EEG signals using RAG |
+| [**IP-SAKTI Sahayak**](https://github.com/karthikeya-kompella/ip-sakti) | Multilingual assistant for Ayurveda IP and regulatory guidance ([frontend](https://github.com/karthikeya-kompella/ip-sakti-frontend)) |
+| [**Multi-Agent Orchestration**](https://github.com/karthikeya-kompella/Multi-Agent-Orchestration) | LangGraph supervisor that routes work to specialist agents |
+| [**RAG Chat Bot**](https://github.com/karthikeya-kompella/RAG-CHAT-BOT) | Ask questions about your own PDF and text files |
+| [**Karthikeya Agent**](https://github.com/karthikeya-kompella/karthikeya-agent) | Chrome extension to question any webpage with a local LLM |
+| [**F1 PitWall**](https://github.com/karthikeya-kompella/f1-pitwall) | Power BI dashboard for an F1 team principal |
+| [**Bank Fraud Detection**](https://github.com/karthikeya-kompella/neo4j-bank-fraud-detection-) | Finds fraud rings in a Neo4j graph |
+| [**Trading Copilot**](https://github.com/karthikeya-kompella/trading-copilot) | Market regimes, anomalies and plain-English stock reports |
+| [**Customer Churn Prediction**](https://github.com/karthikeya-kompella/Customer-Churn-Prediction-Using-Data-Mining-Algorithms) | Predicts which telecom customers will leave |
+| [**Fake Review Detection**](https://github.com/karthikeya-kompella/fake-review-detection) | Spots computer-generated reviews with NLP |
+| [**Smart Logistics**](https://github.com/karthikeya-kompella/smart-logisticss-) | Django package tracker that explains delays |
+| [**Weather Dashboard**](https://github.com/karthikeya-kompella/weather-dashboard) | Live weather and forecasts for any city |
+| [**DSA Path**](https://github.com/karthikeya-kompella/karthikeys-dsa-path) | Website for learning data structures and algorithms |
+| [**LeetCode Solutions**](https://github.com/karthikeya-kompella/dsa) | My interview-practice solutions in Java |
+| [**3D Portfolio**](https://github.com/karthikeya-kompella/portfolio_data-center-) | My portfolio as a 3D data center |
+| [**Portfolio**](https://github.com/karthikeya-kompella/portfolio) | My personal website |
+| [**Jarvis 2.0**](https://github.com/karthikeya-kompella/jarvis-version2.O) | Voice assistant with a desktop cat and panda 🐱🐼 |
+| [**Voice Assistant**](https://github.com/karthikeya-kompella/VOICE-ASSISTANT) | My first Python voice assistant |
+| [**Traffic Chaser**](https://github.com/karthikeya-kompella/TRAFFIC-CHASER-GAME-BUILT-USING-PYTHON) | Car dodging game built with Pygame |
+| [**CI Practice**](https://github.com/karthikeya-kompella/ci-practise) | GitHub Actions test pipelines |
 
 ### KNETRA
 
@@ -41,34 +59,6 @@ I'm the **CEO & Founder of [KNETRA](https://knetra.live)**, built in Hyderabad. 
 
 - **KORTEX**: a team workspace where every channel has its own AI agent that answers from the channel's documents, with sources
 - **KNETRA Voice AI**: voice agents that answer and place business calls in English, Telugu and Hindi
-
-<details>
-<summary><b>🧠 AI agents and RAG</b></summary>
-<br>
-
-- [**KRAG**](https://github.com/karthikeya-kompella/KRAG---BACKEND): multi-tenant RAG platform with hybrid retrieval and tenant isolation ([frontend](https://github.com/karthikeya-kompella/KRAG---OCEAN-OF-KNOWLEDGE-))
-- [**Multi-Agent Orchestration**](https://github.com/karthikeya-kompella/Multi-Agent-Orchestration): LangGraph supervisor routing work to specialist agents
-
-</details>
-
-<details>
-<summary><b>📊 Data, graphs and ML</b></summary>
-<br>
-
-- [**F1 PitWall**](https://github.com/karthikeya-kompella/f1-pitwall): Power BI dashboard for an F1 team principal
-- [**Bank Fraud Detection**](https://github.com/karthikeya-kompella/neo4j-bank-fraud-detection-): finding fraud rings in a Neo4j graph
-- [**Trading Copilot**](https://github.com/karthikeya-kompella/trading-copilot): market regimes, anomalies and plain-English reports
-- [**Fake Review Detection**](https://github.com/karthikeya-kompella/fake-review-detection): NLP classifier for computer-generated reviews
-
-</details>
-
-<details>
-<summary><b>🤖 Just for fun</b></summary>
-<br>
-
-- [**Jarvis 2.0**](https://github.com/karthikeya-kompella/jarvis-version2.O): voice assistant, with a cat and a panda living on the desktop 🐱🐼
-
-</details>
 
 ## 🏎️ Contribution Grand Prix
 
