@@ -27,15 +27,15 @@
 ## 🔧 Current Garage
 
 ```text
-GRID   MACHINE                 WHAT IT DOES                          STATUS
- P1    KNETRA                  AI workspace and voice AI             🟢 LIVE
- P2    F1 PitWall              Power BI dashboard for a team boss    🔴 on track
- P3    Jarvis 2.0              voice assistant + desktop cat, panda  🔴 on track
+ P   MACHINE       WHAT IT DOES              STATUS
+ 1   KNETRA        AI workspace + voice AI   🟢 LIVE
+ 2   F1 PitWall    Power BI team dashboard   🔴 on track
+ 3   Jarvis 2.0    voice assistant + pets    🔴 on track
 ```
 
 ### KNETRA
 
-[![knetra.live](https://img.shields.io/badge/knetra.live-LIVE-e10600?style=for-the-badge&labelColor=111111)](https://knetra.live)
+<a href="https://knetra.live"><img src="assets/knetra.svg" alt="knetra.live is live"></a>
 
 I'm the **CEO & Founder of [KNETRA](https://knetra.live)**, built in Hyderabad. I started it to give businesses AI they can trust: grounded in their own information and bounded by their own rules.
 
@@ -94,5 +94,5 @@ while alive:
 <p align="center">
   <a href="https://github.com/karthikeya-kompella"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"></a>
   <a href="https://www.linkedin.com/in/karthikeyakompella/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
-  <a href="https://knetra.live"><img src="https://img.shields.io/badge/KNETRA-knetra.live-e10600?style=for-the-badge&labelColor=111111" height="48" alt="knetra.live"></a>
+  <a href="https://knetra.live"><img src="assets/knetra.svg" alt="knetra.live"></a>
 </p>
