@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Karthikeya Kompella: backend and AI engineering">
+  <img src="assets/banner.svg" width="100%" alt="Kartikeya Kompella: backend and AI engineering">
 </p>
 
 I'm a Computer Science student at VIT-AP (class of 2028), based in Hyderabad. I build backend systems and AI products, and I take them all the way to a live server.

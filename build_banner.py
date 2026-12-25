@@ -309,7 +309,7 @@ def build():
 <path d="M640 14L590 366h12L652 14z" fill="{BLACK}"/>
 {flag(522, 262)}
 {start_lights()}
-{word("KARTHIKEYA", 40, 92, 8.6, .1)}
+{word("KARTIKEYA", 40, 92, 8.6, .1)}
 {word("KOMPELLA", 40, 166, 8.6, .7)}
 {typing(40, 262)}
 <text x="40" y="292" class="mono" font-size="14" fill="{WHITE}">Python · FastAPI · PostgreSQL · LangGraph · AWS</text>
