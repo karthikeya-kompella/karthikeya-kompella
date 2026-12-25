@@ -1,88 +1,52 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Karthikeya Kompella: anime coder and F1 racing banner">
+  <img src="assets/banner.svg" width="100%" alt="Karthikeya Kompella: backend and AI engineering">
 </p>
 
-## 🏁 Tech Stack
+I'm a Computer Science student at VIT-AP (class of 2028), based in Hyderabad. I build backend systems and AI products, and I take them all the way to a live server.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,react,nextjs,tailwind,vite,express" alt="Python, Java, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind, Vite, Express">
-  <br><br>
-  <img src="https://skillicons.dev/icons?i=fastapi,postgres,redis,docker,git,github,vscode" alt="FastAPI, PostgreSQL, Redis, Docker, Git, GitHub, VS Code">
-</p>
+**Open to internships** in backend, AI engineering and data. Right now I'm a data analyst intern at Axlero Innovative Solutions and the founder of [KNETRA](https://knetra.live).
 
-## 🧠 AI & Frameworks
+**[LinkedIn](https://www.linkedin.com/in/karthikeyakompella/)** &nbsp;|&nbsp; **[KORTEX, live](https://kortex.knetra.live)** &nbsp;|&nbsp; **[KNETRA](https://knetra.live)**
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn" height="48" alt="PyTorch, scikit-learn">
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/langchain" height="44" alt="LangChain" title="LangChain">
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/langgraph" height="44" alt="LangGraph" title="LangGraph">
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/huggingface" height="44" alt="Hugging Face" title="Hugging Face">
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/neo4j" height="44" alt="Neo4j" title="Neo4j">
-</p>
+## Featured: KORTEX
 
-## 🔧 Current Garage
+**A team chat where every channel has AI agents.** They answer from the company's own files and show the source, turn a conversation into tasks, and draft the daily report. A person always approves.
 
-| Project | What it does |
+<a href="https://github.com/karthikeya-kompella/kortex-showcase"><img src="https://raw.githubusercontent.com/karthikeya-kompella/kortex-showcase/main/images/answer.webp" width="100%" alt="KORTEX: an agent answers a question in the chat and shows the page it came from"></a>
+
+- **Many companies, safely separated:** PostgreSQL row-level security filters every query in the database itself
+- **8 AI agents** behind one LangGraph supervisor, limited to what the person who asks may see
+- **Real time:** WebSockets and Redis, with a job queue in PostgreSQL so no question gets lost
+- **Running on AWS** with Docker, HTTPS, daily backups and more than 420 automated tests
+
+FastAPI, PostgreSQL, Redis, LangGraph, React, Docker, AWS. **[Demo video and architecture](https://github.com/karthikeya-kompella/kortex-showcase)** (the source code is private)
+
+## More projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| **[KRAG](https://github.com/karthikeya-kompella/KRAG---BACKEND)** | Lets several companies ask questions about their own PDFs. Joins keyword and vector search, and processes files in the background | FastAPI, PostgreSQL, Celery, Redis, ChromaDB |
+| **[F1 PitWall](https://github.com/karthikeya-kompella/f1-pitwall)** | A dashboard for a Formula 1 team principal: tyre wear, strategy and the next race simulated 20,000 times | Python, DuckDB, scikit-learn, Power BI |
+| **[Bank Fraud Detection](https://github.com/karthikeya-kompella/neo4j-bank-fraud-detection-)** | Finds fraud rings, circular transfers and shared identities in a graph of synthetic bank data | Neo4j, Cypher, FastAPI, Docker |
+| **[IP-SAKTI Sahayak](https://github.com/karthikeya-kompella/ip-sakti)** | Answers questions on Ayurveda patents and rules in India and the US, from official documents, with sources | FastAPI, PostgreSQL, multilingual embeddings, React |
+| **[Page Q&A extension](https://github.com/karthikeya-kompella/karthikeya-agent)** | A Chrome extension that answers questions about any page with a model on your own computer | JavaScript, Ollama, TF-IDF |
+| **[NeuroRAG](https://github.com/karthikeya-kompella/NEURO-RAG---RESEARCH-)** | Early research: explaining stress signals in 112 EEG recordings ([DOI](https://doi.org/10.5281/zenodo.20677189)) | Python, MNE, SQLite, LLMs |
+
+I practise data structures and algorithms in Java: **[LeetCode solutions](https://github.com/karthikeya-kompella/dsa)**.
+
+## Skills
+
+| | |
 |---|---|
-| [**KNETRA**](https://knetra.live) | AI products for businesses: team workspace and voice AI |
-| [**KRAG**](https://github.com/karthikeya-kompella/KRAG---BACKEND) | Multi-tenant RAG platform for querying company documents ([frontend](https://github.com/karthikeya-kompella/KRAG---OCEAN-OF-KNOWLEDGE-)) |
-| [**NeuroRAG**](https://github.com/karthikeya-kompella/NEURO-RAG---RESEARCH-) | Explainable stress detection from EEG signals using RAG |
-| [**IP-SAKTI Sahayak**](https://github.com/karthikeya-kompella/ip-sakti) | Multilingual assistant for Ayurveda IP and regulatory guidance ([frontend](https://github.com/karthikeya-kompella/ip-sakti-frontend)) |
-| [**Multi-Agent Orchestration**](https://github.com/karthikeya-kompella/Multi-Agent-Orchestration) | LangGraph supervisor that routes work to specialist agents |
-| [**RAG Chat Bot**](https://github.com/karthikeya-kompella/RAG-CHAT-BOT) | Ask questions about your own PDF and text files |
-| [**Karthikeya Agent**](https://github.com/karthikeya-kompella/karthikeya-agent) | Chrome extension to question any webpage with a local LLM |
-| [**F1 PitWall**](https://github.com/karthikeya-kompella/f1-pitwall) | Power BI dashboard for an F1 team principal |
-| [**Bank Fraud Detection**](https://github.com/karthikeya-kompella/neo4j-bank-fraud-detection-) | Finds fraud rings in a Neo4j graph |
-| [**Trading Copilot**](https://github.com/karthikeya-kompella/trading-copilot) | Market regimes, anomalies and plain-English stock reports |
-| [**Customer Churn Prediction**](https://github.com/karthikeya-kompella/Customer-Churn-Prediction-Using-Data-Mining-Algorithms) | Predicts which telecom customers will leave |
-| [**Fake Review Detection**](https://github.com/karthikeya-kompella/fake-review-detection) | Spots computer-generated reviews with NLP |
-| [**Smart Logistics**](https://github.com/karthikeya-kompella/smart-logisticss-) | Django package tracker that explains delays |
-| [**Weather Dashboard**](https://github.com/karthikeya-kompella/weather-dashboard) | Live weather and forecasts for any city |
-| [**DSA Path**](https://github.com/karthikeya-kompella/karthikeys-dsa-path) | Website for learning data structures and algorithms |
-| [**LeetCode Solutions**](https://github.com/karthikeya-kompella/dsa) | My interview-practice solutions in Java |
-| [**3D Portfolio**](https://github.com/karthikeya-kompella/portfolio_data-center-) | My portfolio as a 3D data center |
-| [**Portfolio**](https://github.com/karthikeya-kompella/portfolio) | My personal website |
-| [**Jarvis 2.0**](https://github.com/karthikeya-kompella/jarvis-version2.O) | Voice assistant with a desktop cat and panda 🐱🐼 |
-| [**Voice Assistant**](https://github.com/karthikeya-kompella/VOICE-ASSISTANT) | My first Python voice assistant |
-| [**Traffic Chaser**](https://github.com/karthikeya-kompella/TRAFFIC-CHASER-GAME-BUILT-USING-PYTHON) | Car dodging game built with Pygame |
-| [**CI Practice**](https://github.com/karthikeya-kompella/ci-practise) | GitHub Actions test pipelines |
+| **Languages** | Python, Java, SQL, JavaScript, TypeScript |
+| **Backend** | FastAPI, SQLAlchemy, PostgreSQL, Redis, Celery, WebSockets, JWT |
+| **AI** | RAG, LangGraph, LangChain, vector search (pgvector, ChromaDB), Neo4j |
+| **Data** | pandas, scikit-learn, DuckDB, Power BI |
+| **Frontend** | React, Vite, Tailwind CSS |
+| **Running it** | Docker, AWS EC2, GitHub Actions, Linux, Git |
 
-### KNETRA
-
-<a href="https://knetra.live"><img src="assets/knetra.svg" alt="knetra.live is live"></a>
-
-I'm the **CEO & Founder of [KNETRA](https://knetra.live)**, built in Hyderabad. I started it to give businesses AI they can trust: grounded in their own information and bounded by their own rules.
-
-- **KORTEX**: a team workspace where every channel has its own AI agent that answers from the channel's documents, with sources
-- **KNETRA Voice AI**: voice agents that answer and place business calls in English, Telugu and Hindi
-
-## 🏎️ Contribution Grand Prix
+## Contributions
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/karthikeya-kompella/karthikeya-kompella/output/grandprix.svg" width="100%" alt="An F1 car racing over my contribution graph">
-</p>
-
-## 📻 Team Radio
-
-```python
-while alive:
-    lap = learn()
-    garage.append(lap)
-
-    if lap.broke:
-        box_box()        # pit, fix, rejoin
-
-    push()               # flat out, every lap
-```
-
-## 🤝 Connect
-
-<p align="center">
-  <a href="https://github.com/karthikeya-kompella"><img src="https://skillicons.dev/icons?i=github" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/karthikeyakompella/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn"></a>
-  <a href="https://knetra.live"><img src="assets/knetra.svg" alt="knetra.live"></a>
 </p>

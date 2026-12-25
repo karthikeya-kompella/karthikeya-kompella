@@ -16,7 +16,7 @@ RED, DARK_RED, WHITE, BLACK = "#e10600", "#9b0400", "#ffffff", "#111111"
 GW, GH, CELL, AX, AY = 130, 117, 3, 610, 15
 K, D, M, L, S, P = (17, 17, 17), (55, 55, 55), (105, 105, 105), (170, 170, 170), (214, 214, 214), (244, 244, 244)
 
-ROLES = ["CEO & Founder @ KNETRA", "CSE student @ VIT-AP", "I build RAG systems and AI agents"]
+ROLES = ["Backend and AI engineering", "CS student @ VIT-AP, class of 2028", "Founder @ KNETRA"]
 
 FONT = {
     "K": ["10001", "10010", "10100", "11000", "10100", "10010", "10001"],
@@ -312,7 +312,7 @@ def build():
 {word("KARTHIKEYA", 40, 92, 8.6, .1)}
 {word("KOMPELLA", 40, 166, 8.6, .7)}
 {typing(40, 262)}
-<text x="40" y="292" class="mono" font-size="14" fill="{WHITE}">Python · FastAPI · LangGraph · Neo4j · Power BI</text>
+<text x="40" y="292" class="mono" font-size="14" fill="{WHITE}">Python · FastAPI · PostgreSQL · LangGraph · AWS</text>
 <rect x="40" y="312" width="196" height="36" rx="18" fill="{WHITE}"/>
 <circle class="ping" cx="62" cy="330" r="6" fill="{RED}"/><circle cx="62" cy="330" r="6" fill="{RED}"/>
 <text x="78" y="336" class="mono" font-size="16" font-weight="bold" fill="{BLACK}"><tspan fill="{RED}">LIVE</tspan> knetra.live</text>
