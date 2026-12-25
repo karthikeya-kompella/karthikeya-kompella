@@ -26,6 +26,7 @@ FastAPI, PostgreSQL, Redis, LangGraph, React, Docker, AWS. **[Demo video and arc
 | Project | What it does | Built with |
 |---|---|---|
 | **[KRAG](https://github.com/karthikeya-kompella/KRAG---BACKEND)** | Lets several companies ask questions about their own PDFs. Joins keyword and vector search, and processes files in the background | FastAPI, PostgreSQL, Celery, Redis, ChromaDB |
+| **[Multi-Agent Orchestration](https://github.com/karthikeya-kompella/Multi-Agent-Orchestration)** | A team of AI agents researches a question and writes a report with sources. It waits for a person to approve it | LangGraph, ChromaDB, BM25, pytest |
 | **[F1 PitWall](https://github.com/karthikeya-kompella/f1-pitwall)** | A dashboard for a Formula 1 team principal: tyre wear, strategy and the next race simulated 20,000 times | Python, DuckDB, scikit-learn, Power BI |
 | **[Bank Fraud Detection](https://github.com/karthikeya-kompella/neo4j-bank-fraud-detection-)** | Finds fraud rings, circular transfers and shared identities in a graph of synthetic bank data | Neo4j, Cypher, FastAPI, Docker |
 | **[IP-SAKTI Sahayak](https://github.com/karthikeya-kompella/ip-sakti)** | Answers questions on Ayurveda patents and rules in India and the US, from official documents, with sources | FastAPI, PostgreSQL, multilingual embeddings, React |
